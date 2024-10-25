@@ -42,14 +42,15 @@ https://www.enadu.kro.kr <br>
 
 ### 핵심 기능
 
-#### 1.Search <br>
+#### 1. Search <br>
     <img width="617" alt="image" src="https://github.com/user-attachments/assets/fa399aaf-dbd0-4e43-8cf4-204a329442e1"> <br>
 - 엘라스틱 서치는 역색인 방식으로, 키워드 기반으로 검색을 수행하여 검색을 매우 빠르게 할 수 있다 <br>
 - 역색인 방식은 document들이 indexing되어 (text, documents)란 key, value 형태로 mapping 되는 방식이다 <br>
 <img width="617" alt="image" src="https://github.com/user-attachments/assets/37483c40-01b4-48d7-81ae-552b3183a2fe"> <br>
 - 기존의 db에서 logstash가 1분마다 데이터를 조회하고 elastic search에 저장한다 <br>
 <br>
-#### 2.Chat <br>
+
+#### 2. Chat <br>
     <img width="613" alt="image" src="https://github.com/user-attachments/assets/4e3eb6f1-795a-4bab-980a-4607a6e54f50"> <br>
 - Pub/Sub 구조 <br>
   - 서버 이중화로 인한 데이터 동기화 문제로 채팅에 외부 메시지 브로커를 추가하였다 <br>
