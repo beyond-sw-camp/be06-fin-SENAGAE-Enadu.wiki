@@ -48,6 +48,7 @@ https://www.enadu.kro.kr <br>
 - 역색인 방식은 document들이 indexing되어 (text, documents)란 key, value 형태로 mapping 되는 방식이다 <br>
 <img width="617" alt="image" src="https://github.com/user-attachments/assets/37483c40-01b4-48d7-81ae-552b3183a2fe"> <br>
 - 기존의 db에서 logstash가 1분마다 데이터를 조회하고 elastic search에 저장한다 <br>
+<br>
   - **2. Chat**<br>
     <img width="613" alt="image" src="https://github.com/user-attachments/assets/4e3eb6f1-795a-4bab-980a-4607a6e54f50"> <br>
 - Pub/Sub 구조 <br>
@@ -60,7 +61,9 @@ https://www.enadu.kro.kr <br>
 - 카프카
   - 메시지 브로커와 이벤트 스트리밍 플랫폼 모두 이벤트를 수신하고, 이것을 consumer에게 전달한다.
   - 고가용성의 설계를 가진 애플리케이션을 위해 트래픽이 많고, 장애가 생겼을때 대응할 수 있는 포인트가 조금 더 명확한 Kafka를 사용하기로 결정하였다.
+<br>
   - **3. Aop**<br>
+<br>
   - **4. Batch**<br>
     <img width="617" alt="image" src="https://github.com/user-attachments/assets/b80ec394-995f-4ea4-9b49-2ce0854156b2"> <br>
 - 외부 api로부터 가져온 데이터들을 데이터베이스에 저장하는 작업을 Spring Batch를 통해 구현하고, 해당 작업을 Kubernetes의 CronJob을 통해 주기적으로 설정한 일을 수행한다. <br>
